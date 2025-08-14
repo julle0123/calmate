@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row g-3">
+  <div class="col-lg-9">
+    <div class="d-flex align-items-center gap-2">
+      <input id="quickText" class="form-control" placeholder="예: 내일 오전 10시 팀 미팅 1시간, 우선순위 높음">
+      <button id="btnQuick" class="btn btn-primary">빠른 추가</button>
+    </div>
+    <div id="preview" class="preview-card d-none"></div>
+    <div id='calendar' class="mt-3"></div>
+  </div>
+  <div class="col-lg-3">
+    <div id="assistant" class="border rounded p-3">
+      <h5>어시스턴트</h5>
+      <div id="chat-log" class="small mb-2">
+        <div><b>CalMate:</b> 안녕하세요! 일정 관리를 도와드릴게요.</div>
+      </div>
+      <div class="input-group">
+        <input id="askText" class="form-control" placeholder="이번주 일정 알려줘">
+        <button id="btnAsk" class="btn btn-outline-secondary">질문</button>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
